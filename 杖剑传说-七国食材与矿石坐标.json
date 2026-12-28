@@ -1,0 +1,1352 @@
+{
+  "game": "杖剑传说",
+  "sourceFile": "杖剑传说-七国食材与矿石坐标.md",
+  "sourceUrl": "https://www.purrwikimania.com/zh/gathering-map",
+  "coordinateSystem": "地图格坐标，zone 为分区编号，x、y 为互动地图 Cell 的横纵坐标。",
+  "notes": [
+    "仅统计 maps[].materials[].points，附近推荐和玩家地标另作参考。",
+    "count 为收录数，sourceCount 为原文记录的图层标记数，部分材料仅收录选点。",
+    "标记可用于查找附近的刷新区域。未在游戏中实测，无法直接用作屏幕点击坐标。"
+  ],
+  "mapCount": 7,
+  "pointCount": 442,
+  "categoryCounts": {
+    "食材": 234,
+    "精锻石": 185,
+    "宝石": 23
+  },
+  "maps": [
+    {
+      "name": "森之国",
+      "count": 69,
+      "mapUrl": "https://www.purrwikimania.com/zh/gathering-map#map=11&show=refined",
+      "localMap": "杖剑助手/releases/0.6.289/assets/resource/data/maps/森之国.png",
+      "guideUrl": "https://www.taptap.cn/moment/680699782800344583",
+      "nearby": {
+        "zone": 17,
+        "points": [
+          {
+            "material": "蓝鸟蛋",
+            "x": 66,
+            "y": 147
+          },
+          {
+            "material": "土豆",
+            "x": 64,
+            "y": 142
+          },
+          {
+            "material": "嘟嘟莓",
+            "x": 69,
+            "y": 141
+          }
+        ]
+      },
+      "tip": "8 区的蓝鸟蛋 126,89 与精锻石 125,88 斜向相邻。11 区可从嘟嘟莓 94,71 往精锻石 98,70 附近找。",
+      "materials": [
+        {
+          "name": "土豆",
+          "category": "食材",
+          "count": 20,
+          "sourceCount": 36,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=11&hide=gem,epic,legendary",
+          "priorityHint": "14、17、7",
+          "priorityZones": [
+            14,
+            17,
+            7
+          ],
+          "points": [
+            { "zone": 1, "x": 187, "y": 124 },
+            { "zone": 2, "x": 183, "y": 91 },
+            { "zone": 3, "x": 178, "y": 84 },
+            { "zone": 4, "x": 135, "y": 94 },
+            { "zone": 5, "x": 155, "y": 133 },
+            { "zone": 6, "x": 109, "y": 126 },
+            { "zone": 7, "x": 61, "y": 93 },
+            { "zone": 7, "x": 79, "y": 91 },
+            { "zone": 7, "x": 82, "y": 105 },
+            { "zone": 7, "x": 106, "y": 111 },
+            { "zone": 9, "x": 125, "y": 77 },
+            { "zone": 9, "x": 134, "y": 60 },
+            { "zone": 10, "x": 99, "y": 53 },
+            { "zone": 11, "x": 70, "y": 79 },
+            { "zone": 12, "x": 73, "y": 65 },
+            { "zone": 14, "x": 22, "y": 77 },
+            { "zone": 14, "x": 22, "y": 92 },
+            { "zone": 15, "x": 57, "y": 112 },
+            { "zone": 17, "x": 64, "y": 142 },
+            { "zone": 17, "x": 68, "y": 140 }
+          ]
+        },
+        {
+          "name": "嘟嘟莓",
+          "category": "食材",
+          "count": 13,
+          "sourceCount": 24,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=11&hide=gem,rare,legendary",
+          "priorityHint": "11、17、4、7",
+          "priorityZones": [
+            11,
+            17,
+            4,
+            7
+          ],
+          "points": [
+            { "zone": 1, "x": 186, "y": 114 },
+            { "zone": 3, "x": 158, "y": 88 },
+            { "zone": 4, "x": 134, "y": 93 },
+            { "zone": 5, "x": 148, "y": 114 },
+            { "zone": 7, "x": 88, "y": 87 },
+            { "zone": 7, "x": 100, "y": 120 },
+            { "zone": 8, "x": 116, "y": 95 },
+            { "zone": 10, "x": 148, "y": 69 },
+            { "zone": 11, "x": 67, "y": 77 },
+            { "zone": 11, "x": 85, "y": 69 },
+            { "zone": 11, "x": 94, "y": 71 },
+            { "zone": 14, "x": 33, "y": 56 },
+            { "zone": 17, "x": 69, "y": 141 }
+          ]
+        },
+        {
+          "name": "蓝鸟蛋",
+          "category": "食材",
+          "count": 15,
+          "sourceCount": 15,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=11&hide=gem,rare,epic",
+          "priorityHint": "分散，各区最多 1 处",
+          "priorityZones": [],
+          "points": [
+            { "zone": 1, "x": 185, "y": 123 },
+            { "zone": 2, "x": 195, "y": 98 },
+            { "zone": 3, "x": 144, "y": 85 },
+            { "zone": 4, "x": 160, "y": 93 },
+            { "zone": 5, "x": 136, "y": 121 },
+            { "zone": 6, "x": 116, "y": 137 },
+            { "zone": 7, "x": 87, "y": 115 },
+            { "zone": 8, "x": 126, "y": 89 },
+            { "zone": 9, "x": 136, "y": 67 },
+            { "zone": 11, "x": 79, "y": 55 },
+            { "zone": 12, "x": 43, "y": 63 },
+            { "zone": 13, "x": 52, "y": 74 },
+            { "zone": 15, "x": 46, "y": 116 },
+            { "zone": 16, "x": 19, "y": 138 },
+            { "zone": 17, "x": 66, "y": 147 }
+          ]
+        },
+        {
+          "name": "精锻石",
+          "category": "精锻石",
+          "count": 21,
+          "sourceCount": 21,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=11&hide=gem,rare,epic,legendary&show=refined",
+          "priorityHint": "17、11、9",
+          "priorityZones": [
+            17,
+            11,
+            9
+          ],
+          "points": [
+            { "zone": 2, "x": 184, "y": 82 },
+            { "zone": 3, "x": 160, "y": 88 },
+            { "zone": 4, "x": 156, "y": 109 },
+            { "zone": 5, "x": 153, "y": 127 },
+            { "zone": 7, "x": 102, "y": 113 },
+            { "zone": 8, "x": 125, "y": 88 },
+            { "zone": 9, "x": 109, "y": 76 },
+            { "zone": 9, "x": 125, "y": 56 },
+            { "zone": 10, "x": 113, "y": 54 },
+            { "zone": 11, "x": 83, "y": 77 },
+            { "zone": 11, "x": 93, "y": 44 },
+            { "zone": 11, "x": 98, "y": 70 },
+            { "zone": 12, "x": 70, "y": 55 },
+            { "zone": 14, "x": 23, "y": 52 },
+            { "zone": 14, "x": 44, "y": 93 },
+            { "zone": 15, "x": 41, "y": 121 },
+            { "zone": 15, "x": 67, "y": 117 },
+            { "zone": 17, "x": 35, "y": 147 },
+            { "zone": 17, "x": 43, "y": 126 },
+            { "zone": 17, "x": 113, "y": 111 },
+            { "zone": 17, "x": 215, "y": 74 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "山之国",
+      "count": 57,
+      "mapUrl": "https://www.purrwikimania.com/zh/gathering-map#map=12&show=refined",
+      "localMap": "杖剑助手/releases/0.6.289/assets/resource/data/maps/山之国.png",
+      "guideUrl": "https://www.taptap.cn/moment/680699782800344583",
+      "nearby": {
+        "zone": 12,
+        "points": [
+          {
+            "material": "绿洲之星",
+            "x": 104,
+            "y": 80
+          },
+          {
+            "material": "精锻石",
+            "x": 105,
+            "y": 79
+          },
+          {
+            "material": "刺刺果",
+            "x": 108,
+            "y": 83
+          }
+        ]
+      },
+      "tip": "18 区另有一组食材，绿洲之星 150,157 附近有刺刺果 151,161、甲壳栗 155,164，想找矿可顺带看 139,160。",
+      "materials": [
+        {
+          "name": "刺刺果",
+          "category": "食材",
+          "count": 9,
+          "sourceCount": 48,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=12&hide=gem,epic,legendary",
+          "priorityHint": "18、6、15",
+          "priorityZones": [
+            18,
+            6,
+            15
+          ],
+          "points": [
+            { "zone": 6, "x": 157, "y": 57 },
+            { "zone": 7, "x": 173, "y": 84 },
+            { "zone": 12, "x": 108, "y": 83 },
+            { "zone": 15, "x": 39, "y": 78 },
+            { "zone": 15, "x": 62, "y": 70 },
+            { "zone": 15, "x": 96, "y": 61 },
+            { "zone": 18, "x": 138, "y": 165 },
+            { "zone": 18, "x": 151, "y": 161 },
+            { "zone": 18, "x": 161, "y": 165 }
+          ]
+        },
+        {
+          "name": "甲壳栗",
+          "category": "食材",
+          "count": 9,
+          "sourceCount": 30,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=12&hide=gem,rare,legendary",
+          "priorityHint": "12、15、18",
+          "priorityZones": [
+            12,
+            15,
+            18
+          ],
+          "points": [
+            { "zone": 12, "x": 96, "y": 92 },
+            { "zone": 12, "x": 155, "y": 140 },
+            { "zone": 13, "x": 83, "y": 81 },
+            { "zone": 15, "x": 38, "y": 84 },
+            { "zone": 15, "x": 40, "y": 120 },
+            { "zone": 15, "x": 64, "y": 76 },
+            { "zone": 15, "x": 88, "y": 63 },
+            { "zone": 18, "x": 121, "y": 163 },
+            { "zone": 18, "x": 155, "y": 164 }
+          ]
+        },
+        {
+          "name": "绿洲之星",
+          "category": "食材",
+          "count": 17,
+          "sourceCount": 17,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=12&hide=gem,rare,epic",
+          "priorityHint": "18、6",
+          "priorityZones": [
+            18,
+            6
+          ],
+          "points": [
+            { "zone": 1, "x": 243, "y": 49 },
+            { "zone": 2, "x": 213, "y": 35 },
+            { "zone": 3, "x": 250, "y": 72 },
+            { "zone": 4, "x": 214, "y": 101 },
+            { "zone": 6, "x": 161, "y": 75 },
+            { "zone": 6, "x": 233, "y": 124 },
+            { "zone": 7, "x": 167, "y": 105 },
+            { "zone": 8, "x": 167, "y": 127 },
+            { "zone": 9, "x": 139, "y": 96 },
+            { "zone": 10, "x": 131, "y": 126 },
+            { "zone": 12, "x": 104, "y": 80 },
+            { "zone": 13, "x": 83, "y": 77 },
+            { "zone": 14, "x": 66, "y": 91 },
+            { "zone": 15, "x": 85, "y": 67 },
+            { "zone": 18, "x": 95, "y": 162 },
+            { "zone": 18, "x": 118, "y": 151 },
+            { "zone": 18, "x": 150, "y": 157 }
+          ]
+        },
+        {
+          "name": "精锻石",
+          "category": "精锻石",
+          "count": 22,
+          "sourceCount": 22,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=12&hide=gem,rare,epic,legendary&show=refined",
+          "priorityHint": "12、18、7",
+          "priorityZones": [
+            12,
+            18,
+            7
+          ],
+          "points": [
+            { "zone": 1, "x": 241, "y": 55 },
+            { "zone": 3, "x": 260, "y": 78 },
+            { "zone": 4, "x": 230, "y": 111 },
+            { "zone": 5, "x": 194, "y": 69 },
+            { "zone": 6, "x": 250, "y": 107 },
+            { "zone": 7, "x": 153, "y": 88 },
+            { "zone": 7, "x": 174, "y": 79 },
+            { "zone": 8, "x": 173, "y": 114 },
+            { "zone": 9, "x": 148, "y": 104 },
+            { "zone": 12, "x": 105, "y": 79 },
+            { "zone": 12, "x": 123, "y": 78 },
+            { "zone": 12, "x": 143, "y": 52 },
+            { "zone": 12, "x": 150, "y": 149 },
+            { "zone": 12, "x": 200, "y": 123 },
+            { "zone": 13, "x": 91, "y": 82 },
+            { "zone": 14, "x": 43, "y": 97 },
+            { "zone": 15, "x": 48, "y": 66 },
+            { "zone": 16, "x": 46, "y": 144 },
+            { "zone": 18, "x": 97, "y": 157 },
+            { "zone": 18, "x": 98, "y": 110 },
+            { "zone": 18, "x": 139, "y": 160 },
+            { "zone": 18, "x": 185, "y": 156 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "泽之国",
+      "count": 66,
+      "mapUrl": "https://www.purrwikimania.com/zh/gathering-map#map=13&show=refined",
+      "localMap": "杖剑助手/releases/0.6.289/assets/resource/data/maps/泽之国.png",
+      "guideUrl": "https://www.taptap.cn/moment/680699782800344583",
+      "nearby": {
+        "zone": 6,
+        "points": [
+          {
+            "material": "八爪鱼",
+            "x": 175,
+            "y": 145
+          },
+          {
+            "material": "水舞叶",
+            "x": 179,
+            "y": 145
+          },
+          {
+            "material": "花瓣鱼",
+            "x": 184,
+            "y": 139
+          },
+          {
+            "material": "精锻石",
+            "x": 180,
+            "y": 136
+          }
+        ]
+      },
+      "tip": "找八爪鱼还可以看 17 区的 60,104 和 60,107，两点在同一列。18 区的八爪鱼 14,106 与花瓣鱼 14,108 也很近。",
+      "materials": [
+        {
+          "name": "水舞叶",
+          "category": "食材",
+          "count": 7,
+          "sourceCount": 46,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=13&hide=gem,epic,legendary",
+          "priorityHint": "6、15、9",
+          "priorityZones": [
+            6,
+            15,
+            9
+          ],
+          "points": [
+            { "zone": 6, "x": 165, "y": 133 },
+            { "zone": 6, "x": 179, "y": 145 },
+            { "zone": 7, "x": 157, "y": 109 },
+            { "zone": 9, "x": 168, "y": 81 },
+            { "zone": 9, "x": 171, "y": 81 },
+            { "zone": 15, "x": 86, "y": 48 },
+            { "zone": 15, "x": 96, "y": 65 }
+          ]
+        },
+        {
+          "name": "花瓣鱼",
+          "category": "食材",
+          "count": 10,
+          "sourceCount": 28,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=13&hide=gem,rare,legendary",
+          "priorityHint": "2、18、6",
+          "priorityZones": [
+            2,
+            18,
+            6
+          ],
+          "points": [
+            { "zone": 2, "x": 125, "y": 194 },
+            { "zone": 2, "x": 139, "y": 179 },
+            { "zone": 2, "x": 149, "y": 196 },
+            { "zone": 2, "x": 149, "y": 199 },
+            { "zone": 3, "x": 169, "y": 159 },
+            { "zone": 6, "x": 184, "y": 139 },
+            { "zone": 6, "x": 185, "y": 149 },
+            { "zone": 18, "x": 14, "y": 108 },
+            { "zone": 18, "x": 80, "y": 26 },
+            { "zone": 18, "x": 81, "y": 20 }
+          ]
+        },
+        {
+          "name": "八爪鱼",
+          "category": "食材",
+          "count": 19,
+          "sourceCount": 19,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=13&hide=gem,rare,epic",
+          "priorityHint": "3、2、6、17、18",
+          "priorityZones": [
+            3,
+            2,
+            6,
+            17,
+            18
+          ],
+          "points": [
+            { "zone": 2, "x": 142, "y": 199 },
+            { "zone": 2, "x": 143, "y": 192 },
+            { "zone": 3, "x": 90, "y": 185 },
+            { "zone": 3, "x": 100, "y": 192 },
+            { "zone": 3, "x": 148, "y": 167 },
+            { "zone": 3, "x": 178, "y": 162 },
+            { "zone": 4, "x": 111, "y": 144 },
+            { "zone": 5, "x": 131, "y": 151 },
+            { "zone": 6, "x": 97, "y": 130 },
+            { "zone": 6, "x": 175, "y": 145 },
+            { "zone": 7, "x": 140, "y": 95 },
+            { "zone": 10, "x": 197, "y": 46 },
+            { "zone": 12, "x": 134, "y": 23 },
+            { "zone": 14, "x": 124, "y": 106 },
+            { "zone": 16, "x": 63, "y": 80 },
+            { "zone": 17, "x": 60, "y": 104 },
+            { "zone": 17, "x": 60, "y": 107 },
+            { "zone": 18, "x": 14, "y": 106 },
+            { "zone": 18, "x": 77, "y": 25 }
+          ]
+        },
+        {
+          "name": "精锻石",
+          "category": "精锻石",
+          "count": 30,
+          "sourceCount": 30,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=13&hide=gem,rare,epic,legendary&show=refined",
+          "priorityHint": "18、3、6",
+          "priorityZones": [
+            18,
+            3,
+            6
+          ],
+          "points": [
+            { "zone": 2, "x": 134, "y": 177 },
+            { "zone": 3, "x": 78, "y": 187 },
+            { "zone": 3, "x": 144, "y": 182 },
+            { "zone": 3, "x": 150, "y": 160 },
+            { "zone": 4, "x": 119, "y": 144 },
+            { "zone": 5, "x": 109, "y": 121 },
+            { "zone": 5, "x": 120, "y": 135 },
+            { "zone": 6, "x": 68, "y": 146 },
+            { "zone": 6, "x": 149, "y": 134 },
+            { "zone": 6, "x": 180, "y": 136 },
+            { "zone": 8, "x": 195, "y": 105 },
+            { "zone": 9, "x": 161, "y": 68 },
+            { "zone": 10, "x": 197, "y": 56 },
+            { "zone": 10, "x": 202, "y": 41 },
+            { "zone": 12, "x": 129, "y": 58 },
+            { "zone": 12, "x": 149, "y": 16 },
+            { "zone": 13, "x": 109, "y": 71 },
+            { "zone": 13, "x": 116, "y": 78 },
+            { "zone": 14, "x": 90, "y": 94 },
+            { "zone": 14, "x": 103, "y": 95 },
+            { "zone": 15, "x": 69, "y": 72 },
+            { "zone": 15, "x": 85, "y": 42 },
+            { "zone": 17, "x": 40, "y": 103 },
+            { "zone": 17, "x": 46, "y": 97 },
+            { "zone": 18, "x": 25, "y": 106 },
+            { "zone": 18, "x": 53, "y": 23 },
+            { "zone": 18, "x": 53, "y": 128 },
+            { "zone": 18, "x": 58, "y": 58 },
+            { "zone": 18, "x": 130, "y": 162 },
+            { "zone": 18, "x": 193, "y": 128 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "龙之国",
+      "count": 71,
+      "mapUrl": "https://www.purrwikimania.com/zh/gathering-map#map=14&show=refined",
+      "localMap": "杖剑助手/releases/0.6.289/assets/resource/data/maps/龙之国.png",
+      "guideUrl": "https://www.taptap.cn/moment/695671494721669343",
+      "nearby": {
+        "zone": 18,
+        "points": [
+          {
+            "material": "豆子",
+            "x": 63,
+            "y": 257
+          },
+          {
+            "material": "宝石",
+            "x": 71,
+            "y": 246
+          },
+          {
+            "material": "竹笋",
+            "x": 78,
+            "y": 250
+          },
+          {
+            "material": "大螯蟹",
+            "x": 81,
+            "y": 258
+          }
+        ]
+      },
+      "tip": "碎玉庭附近的大螯蟹 117,256 与精锻石 118,257 横纵各差一格。15 区也有一组，大螯蟹 173,193 和精锻石 173,195 在同一列。",
+      "materials": [
+        {
+          "name": "豆子",
+          "category": "食材",
+          "count": 6,
+          "sourceCount": 33,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=14&hide=gem,epic,legendary",
+          "priorityHint": "8、18、1、5",
+          "priorityZones": [
+            8,
+            18,
+            1,
+            5
+          ],
+          "points": [
+            { "zone": 8, "x": 97, "y": 66 },
+            { "zone": 8, "x": 100, "y": 63 },
+            { "zone": 15, "x": 139, "y": 171 },
+            { "zone": 18, "x": 61, "y": 254 },
+            { "zone": 18, "x": 63, "y": 257 },
+            { "zone": 18, "x": 64, "y": 252 }
+          ]
+        },
+        {
+          "name": "竹笋",
+          "category": "食材",
+          "count": 7,
+          "sourceCount": 24,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=14&hide=gem,rare,legendary",
+          "priorityHint": "5、12、13",
+          "priorityZones": [
+            5,
+            12,
+            13
+          ],
+          "points": [
+            { "zone": 3, "x": 198, "y": 110 },
+            { "zone": 12, "x": 156, "y": 64 },
+            { "zone": 12, "x": 160, "y": 68 },
+            { "zone": 13, "x": 58, "y": 180 },
+            { "zone": 13, "x": 61, "y": 177 },
+            { "zone": 13, "x": 64, "y": 179 },
+            { "zone": 18, "x": 78, "y": 250 }
+          ]
+        },
+        {
+          "name": "大螯蟹",
+          "category": "食材",
+          "count": 25,
+          "sourceCount": 25,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=14&hide=gem,rare,epic",
+          "priorityHint": "18、1、6、10",
+          "priorityZones": [
+            18,
+            1,
+            6,
+            10
+          ],
+          "points": [
+            { "zone": 1, "x": 241, "y": 90 },
+            { "zone": 1, "x": 243, "y": 89 },
+            { "zone": 1, "x": 243, "y": 91 },
+            { "zone": 5, "x": 155, "y": 121 },
+            { "zone": 6, "x": 137, "y": 137 },
+            { "zone": 6, "x": 138, "y": 139 },
+            { "zone": 6, "x": 140, "y": 136 },
+            { "zone": 7, "x": 99, "y": 157 },
+            { "zone": 7, "x": 101, "y": 158 },
+            { "zone": 10, "x": 52, "y": 100 },
+            { "zone": 10, "x": 54, "y": 97 },
+            { "zone": 10, "x": 55, "y": 99 },
+            { "zone": 14, "x": 50, "y": 209 },
+            { "zone": 14, "x": 51, "y": 210 },
+            { "zone": 14, "x": 51, "y": 213 },
+            { "zone": 15, "x": 169, "y": 194 },
+            { "zone": 15, "x": 171, "y": 192 },
+            { "zone": 15, "x": 173, "y": 193 },
+            { "zone": 18, "x": 73, "y": 100 },
+            { "zone": 18, "x": 81, "y": 258 },
+            { "zone": 18, "x": 83, "y": 259 },
+            { "zone": 18, "x": 117, "y": 256 },
+            { "zone": 18, "x": 199, "y": 240 },
+            { "zone": 18, "x": 199, "y": 241 },
+            { "zone": 18, "x": 201, "y": 240 }
+          ]
+        },
+        {
+          "name": "精锻石",
+          "category": "精锻石",
+          "count": 26,
+          "sourceCount": 26,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=14&hide=gem,rare,epic,legendary&show=refined",
+          "priorityHint": "15、9、12、13",
+          "priorityZones": [
+            15,
+            9,
+            12,
+            13
+          ],
+          "points": [
+            { "zone": 2, "x": 215, "y": 146 },
+            { "zone": 3, "x": 191, "y": 82 },
+            { "zone": 5, "x": 160, "y": 104 },
+            { "zone": 5, "x": 167, "y": 82 },
+            { "zone": 6, "x": 129, "y": 147 },
+            { "zone": 6, "x": 130, "y": 146 },
+            { "zone": 7, "x": 116, "y": 84 },
+            { "zone": 9, "x": 63, "y": 56 },
+            { "zone": 9, "x": 72, "y": 37 },
+            { "zone": 9, "x": 73, "y": 35 },
+            { "zone": 11, "x": 96, "y": 139 },
+            { "zone": 12, "x": 56, "y": 142 },
+            { "zone": 12, "x": 58, "y": 142 },
+            { "zone": 12, "x": 78, "y": 148 },
+            { "zone": 13, "x": 27, "y": 189 },
+            { "zone": 13, "x": 31, "y": 177 },
+            { "zone": 13, "x": 78, "y": 175 },
+            { "zone": 15, "x": 159, "y": 189 },
+            { "zone": 15, "x": 173, "y": 195 },
+            { "zone": 15, "x": 180, "y": 177 },
+            { "zone": 15, "x": 181, "y": 179 },
+            { "zone": 15, "x": 199, "y": 198 },
+            { "zone": 15, "x": 201, "y": 185 },
+            { "zone": 16, "x": 187, "y": 223 },
+            { "zone": 18, "x": 118, "y": 257 },
+            { "zone": 18, "x": 208, "y": 82 }
+          ]
+        },
+        {
+          "name": "宝石",
+          "category": "宝石",
+          "count": 7,
+          "sourceCount": 86,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=14&hide=rare,epic,legendary",
+          "priorityHint": "18、12、10",
+          "priorityZones": [
+            18,
+            12,
+            10
+          ],
+          "points": [
+            { "zone": 6, "x": 121, "y": 163 },
+            { "zone": 18, "x": 71, "y": 246 },
+            { "zone": 18, "x": 92, "y": 253 },
+            { "zone": 18, "x": 98, "y": 230 },
+            { "zone": 18, "x": 129, "y": 240 },
+            { "zone": 18, "x": 134, "y": 251 },
+            { "zone": 18, "x": 142, "y": 245 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "羽之国",
+      "count": 85,
+      "mapUrl": "https://www.purrwikimania.com/zh/gathering-map#map=17&show=refined",
+      "localMap": "杖剑助手/releases/0.6.289/assets/resource/data/maps/羽之国.png",
+      "guideUrl": "https://www.taptap.cn/moment/723342905485297979",
+      "nearby": {
+        "zone": 18,
+        "points": [
+          {
+            "material": "兰香茸",
+            "x": 226,
+            "y": 184
+          },
+          {
+            "material": "云海螺肉",
+            "x": 227,
+            "y": 178
+          },
+          {
+            "material": "精锻石",
+            "x": 225,
+            "y": 173
+          },
+          {
+            "material": "宝石",
+            "x": 218,
+            "y": 163
+          }
+        ]
+      },
+      "tip": "同区的阳光果 33,87 和精锻石 31,86 在另一片区域，离上面那组很远。专找阳光果可先看 1 区的三个标记。",
+      "materials": [
+        {
+          "name": "兰香茸",
+          "category": "食材",
+          "count": 5,
+          "sourceCount": 81,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=17&hide=gem,epic,legendary",
+          "priorityHint": "18、4、10",
+          "priorityZones": [
+            18,
+            4,
+            10
+          ],
+          "points": [
+            { "zone": 13, "x": 202, "y": 120 },
+            { "zone": 17, "x": 144, "y": 181 },
+            { "zone": 17, "x": 165, "y": 173 },
+            { "zone": 18, "x": 201, "y": 181 },
+            { "zone": 18, "x": 226, "y": 184 }
+          ]
+        },
+        {
+          "name": "云海螺肉",
+          "category": "食材",
+          "count": 5,
+          "sourceCount": 57,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=17&hide=gem,rare,legendary",
+          "priorityHint": "17、18、15、16",
+          "priorityZones": [
+            17,
+            18,
+            15,
+            16
+          ],
+          "points": [
+            { "zone": 17, "x": 140, "y": 184 },
+            { "zone": 17, "x": 160, "y": 180 },
+            { "zone": 18, "x": 183, "y": 183 },
+            { "zone": 18, "x": 187, "y": 198 },
+            { "zone": 18, "x": 227, "y": 178 }
+          ]
+        },
+        {
+          "name": "阳光果",
+          "category": "食材",
+          "count": 28,
+          "sourceCount": 28,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=17&hide=gem,rare,epic",
+          "priorityHint": "1、2、3、4",
+          "priorityZones": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "points": [
+            { "zone": 1, "x": 28, "y": 205 },
+            { "zone": 1, "x": 42, "y": 191 },
+            { "zone": 1, "x": 47, "y": 179 },
+            { "zone": 2, "x": 203, "y": 222 },
+            { "zone": 2, "x": 223, "y": 242 },
+            { "zone": 3, "x": 254, "y": 197 },
+            { "zone": 3, "x": 256, "y": 139 },
+            { "zone": 4, "x": 233, "y": 40 },
+            { "zone": 4, "x": 269, "y": 51 },
+            { "zone": 5, "x": 92, "y": 32 },
+            { "zone": 5, "x": 149, "y": 25 },
+            { "zone": 6, "x": 29, "y": 62 },
+            { "zone": 6, "x": 63, "y": 48 },
+            { "zone": 7, "x": 71, "y": 175 },
+            { "zone": 8, "x": 91, "y": 166 },
+            { "zone": 9, "x": 54, "y": 100 },
+            { "zone": 9, "x": 64, "y": 115 },
+            { "zone": 10, "x": 87, "y": 79 },
+            { "zone": 10, "x": 105, "y": 90 },
+            { "zone": 11, "x": 207, "y": 85 },
+            { "zone": 11, "x": 219, "y": 71 },
+            { "zone": 12, "x": 226, "y": 104 },
+            { "zone": 12, "x": 238, "y": 107 },
+            { "zone": 13, "x": 204, "y": 140 },
+            { "zone": 14, "x": 213, "y": 104 },
+            { "zone": 15, "x": 121, "y": 123 },
+            { "zone": 17, "x": 140, "y": 224 },
+            { "zone": 18, "x": 33, "y": 87 }
+          ]
+        },
+        {
+          "name": "精锻石",
+          "category": "精锻石",
+          "count": 41,
+          "sourceCount": 41,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=17&hide=gem,rare,epic,legendary&show=refined",
+          "priorityHint": "18、8、17",
+          "priorityZones": [
+            18,
+            8,
+            17
+          ],
+          "points": [
+            { "zone": 2, "x": 206, "y": 228 },
+            { "zone": 3, "x": 251, "y": 192 },
+            { "zone": 3, "x": 254, "y": 147 },
+            { "zone": 3, "x": 263, "y": 178 },
+            { "zone": 4, "x": 220, "y": 41 },
+            { "zone": 4, "x": 280, "y": 57 },
+            { "zone": 4, "x": 281, "y": 71 },
+            { "zone": 5, "x": 118, "y": 24 },
+            { "zone": 5, "x": 143, "y": 24 },
+            { "zone": 6, "x": 46, "y": 65 },
+            { "zone": 6, "x": 63, "y": 52 },
+            { "zone": 7, "x": 63, "y": 168 },
+            { "zone": 7, "x": 64, "y": 176 },
+            { "zone": 7, "x": 81, "y": 172 },
+            { "zone": 8, "x": 73, "y": 149 },
+            { "zone": 8, "x": 87, "y": 169 },
+            { "zone": 8, "x": 114, "y": 173 },
+            { "zone": 8, "x": 118, "y": 154 },
+            { "zone": 9, "x": 70, "y": 93 },
+            { "zone": 9, "x": 76, "y": 113 },
+            { "zone": 10, "x": 128, "y": 80 },
+            { "zone": 11, "x": 217, "y": 77 },
+            { "zone": 12, "x": 222, "y": 91 },
+            { "zone": 12, "x": 243, "y": 84 },
+            { "zone": 12, "x": 246, "y": 102 },
+            { "zone": 14, "x": 197, "y": 99 },
+            { "zone": 14, "x": 199, "y": 114 },
+            { "zone": 15, "x": 125, "y": 110 },
+            { "zone": 15, "x": 143, "y": 105 },
+            { "zone": 15, "x": 176, "y": 112 },
+            { "zone": 16, "x": 146, "y": 132 },
+            { "zone": 16, "x": 146, "y": 149 },
+            { "zone": 17, "x": 131, "y": 219 },
+            { "zone": 17, "x": 144, "y": 200 },
+            { "zone": 17, "x": 149, "y": 188 },
+            { "zone": 17, "x": 149, "y": 223 },
+            { "zone": 18, "x": 31, "y": 86 },
+            { "zone": 18, "x": 51, "y": 115 },
+            { "zone": 18, "x": 170, "y": 23 },
+            { "zone": 18, "x": 206, "y": 167 },
+            { "zone": 18, "x": 225, "y": 173 }
+          ]
+        },
+        {
+          "name": "宝石",
+          "category": "宝石",
+          "count": 6,
+          "sourceCount": 80,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=17&hide=rare,epic,legendary",
+          "priorityHint": "18、12、6",
+          "priorityZones": [
+            18,
+            12,
+            6
+          ],
+          "points": [
+            { "zone": 12, "x": 235, "y": 81 },
+            { "zone": 17, "x": 166, "y": 190 },
+            { "zone": 18, "x": 181, "y": 197 },
+            { "zone": 18, "x": 196, "y": 174 },
+            { "zone": 18, "x": 211, "y": 180 },
+            { "zone": 18, "x": 218, "y": 163 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "哈帕迪",
+      "count": 48,
+      "mapUrl": "https://www.purrwikimania.com/zh/gathering-map#map=19&show=refined",
+      "localMap": "杖剑助手/releases/0.6.289/assets/resource/data/maps/哈帕迪.png",
+      "guideUrl": "https://www.taptap.cn/moment/759224496539306603",
+      "nearby": {
+        "zone": 17,
+        "points": [
+          {
+            "material": "跳跳果",
+            "x": 62,
+            "y": 272
+          },
+          {
+            "material": "南瓜",
+            "x": 62,
+            "y": 278
+          },
+          {
+            "material": "水晶凤梨",
+            "x": 60,
+            "y": 280
+          }
+        ]
+      },
+      "tip": "优先找宝石时可换到 3 区，从精锻石 38,105 看向宝石 34,100。另一组是精锻石 66,79 和水晶凤梨 69,77。",
+      "materials": [
+        {
+          "name": "南瓜",
+          "category": "食材",
+          "count": 5,
+          "sourceCount": 49,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=19&hide=gem,epic,legendary",
+          "priorityHint": "13、14、16、17",
+          "priorityZones": [
+            13,
+            14,
+            16,
+            17
+          ],
+          "points": [
+            { "zone": 13, "x": 115, "y": 227 },
+            { "zone": 13, "x": 144, "y": 213 },
+            { "zone": 16, "x": 91, "y": 281 },
+            { "zone": 17, "x": 62, "y": 278 },
+            { "zone": 17, "x": 80, "y": 254 }
+          ]
+        },
+        {
+          "name": "跳跳果",
+          "category": "食材",
+          "count": 6,
+          "sourceCount": 30,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=19&hide=gem,rare,legendary",
+          "priorityHint": "17、3、18",
+          "priorityZones": [
+            17,
+            3,
+            18
+          ],
+          "points": [
+            { "zone": 4, "x": 64, "y": 71 },
+            { "zone": 10, "x": 143, "y": 187 },
+            { "zone": 13, "x": 122, "y": 209 },
+            { "zone": 17, "x": 20, "y": 237 },
+            { "zone": 17, "x": 43, "y": 236 },
+            { "zone": 17, "x": 62, "y": 272 }
+          ]
+        },
+        {
+          "name": "水晶凤梨",
+          "category": "食材",
+          "count": 10,
+          "sourceCount": 10,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=19&hide=gem,rare,epic",
+          "priorityHint": "17",
+          "priorityZones": [
+            17
+          ],
+          "points": [
+            { "zone": 2, "x": 70, "y": 117 },
+            { "zone": 3, "x": 69, "y": 77 },
+            { "zone": 7, "x": 139, "y": 50 },
+            { "zone": 10, "x": 142, "y": 183 },
+            { "zone": 12, "x": 69, "y": 170 },
+            { "zone": 14, "x": 182, "y": 217 },
+            { "zone": 16, "x": 121, "y": 302 },
+            { "zone": 17, "x": 28, "y": 258 },
+            { "zone": 17, "x": 60, "y": 280 },
+            { "zone": 18, "x": 25, "y": 208 }
+          ]
+        },
+        {
+          "name": "精锻石",
+          "category": "精锻石",
+          "count": 22,
+          "sourceCount": 22,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=19&hide=gem,rare,epic,legendary&show=refined",
+          "priorityHint": "3、13、7、10",
+          "priorityZones": [
+            3,
+            13,
+            7,
+            10
+          ],
+          "points": [
+            { "zone": 1, "x": 72, "y": 125 },
+            { "zone": 3, "x": 38, "y": 105 },
+            { "zone": 3, "x": 58, "y": 99 },
+            { "zone": 3, "x": 66, "y": 79 },
+            { "zone": 4, "x": 47, "y": 56 },
+            { "zone": 5, "x": 92, "y": 42 },
+            { "zone": 7, "x": 133, "y": 69 },
+            { "zone": 7, "x": 158, "y": 33 },
+            { "zone": 9, "x": 132, "y": 111 },
+            { "zone": 10, "x": 123, "y": 142 },
+            { "zone": 10, "x": 160, "y": 127 },
+            { "zone": 11, "x": 125, "y": 156 },
+            { "zone": 12, "x": 75, "y": 173 },
+            { "zone": 13, "x": 75, "y": 216 },
+            { "zone": 13, "x": 101, "y": 220 },
+            { "zone": 13, "x": 141, "y": 211 },
+            { "zone": 14, "x": 149, "y": 243 },
+            { "zone": 14, "x": 174, "y": 227 },
+            { "zone": 16, "x": 103, "y": 265 },
+            { "zone": 16, "x": 123, "y": 280 },
+            { "zone": 17, "x": 38, "y": 239 },
+            { "zone": 18, "x": 51, "y": 219 }
+          ]
+        },
+        {
+          "name": "宝石",
+          "category": "宝石",
+          "count": 5,
+          "sourceCount": 84,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=19&hide=rare,epic,legendary",
+          "priorityHint": "3、7、10",
+          "priorityZones": [
+            3,
+            7,
+            10
+          ],
+          "points": [
+            { "zone": 3, "x": 27, "y": 113 },
+            { "zone": 3, "x": 34, "y": 100 },
+            { "zone": 3, "x": 62, "y": 93 },
+            { "zone": 3, "x": 80, "y": 91 },
+            { "zone": 9, "x": 146, "y": 118 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "伊格尼斯",
+      "count": 46,
+      "mapUrl": "https://www.purrwikimania.com/zh/gathering-map#map=21&show=refined",
+      "localMap": "杖剑助手/releases/0.6.289/assets/resource/data/maps/伊格尼斯.png",
+      "guideUrl": null,
+      "nearby": {
+        "zone": 7,
+        "points": [
+          {
+            "material": "冰冻海虾",
+            "x": 247,
+            "y": 134
+          },
+          {
+            "material": "精锻石",
+            "x": 252,
+            "y": 134
+          },
+          {
+            "material": "冰晶果",
+            "x": 254,
+            "y": 136
+          },
+          {
+            "material": "宝石",
+            "x": 257,
+            "y": 134
+          }
+        ]
+      },
+      "tip": "2 区可围绕宝石 255,160，向两侧找冰晶果 262,166、264,153。想找火龙果则先看 10 区，或去 6 区 230,49 附近顺便找精锻石 240,52。",
+      "materials": [
+        {
+          "name": "火龙果",
+          "category": "食材",
+          "count": 4,
+          "sourceCount": 43,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=21&hide=gem,epic,legendary",
+          "priorityHint": "6、10、4、9",
+          "priorityZones": [
+            6,
+            10,
+            4,
+            9
+          ],
+          "points": [
+            { "zone": 5, "x": 296, "y": 19 },
+            { "zone": 6, "x": 230, "y": 49 },
+            { "zone": 10, "x": 159, "y": 70 },
+            { "zone": 10, "x": 186, "y": 71 }
+          ]
+        },
+        {
+          "name": "冰冻海虾",
+          "category": "食材",
+          "count": 4,
+          "sourceCount": 30,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=21&hide=gem,rare,legendary",
+          "priorityHint": "2、7、8、12",
+          "priorityZones": [
+            2,
+            7,
+            8,
+            12
+          ],
+          "points": [
+            { "zone": 2, "x": 256, "y": 174 },
+            { "zone": 2, "x": 266, "y": 143 },
+            { "zone": 7, "x": 247, "y": 134 },
+            { "zone": 8, "x": 215, "y": 133 }
+          ]
+        },
+        {
+          "name": "冰晶果",
+          "category": "食材",
+          "count": 10,
+          "sourceCount": 10,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=21&hide=gem,rare,epic",
+          "priorityHint": "2、7、11、12",
+          "priorityZones": [
+            2,
+            7,
+            11,
+            12
+          ],
+          "points": [
+            { "zone": 2, "x": 262, "y": 166 },
+            { "zone": 2, "x": 264, "y": 153 },
+            { "zone": 3, "x": 315, "y": 117 },
+            { "zone": 7, "x": 254, "y": 136 },
+            { "zone": 7, "x": 261, "y": 114 },
+            { "zone": 8, "x": 231, "y": 156 },
+            { "zone": 11, "x": 156, "y": 117 },
+            { "zone": 11, "x": 160, "y": 103 },
+            { "zone": 12, "x": 189, "y": 137 },
+            { "zone": 12, "x": 195, "y": 147 }
+          ]
+        },
+        {
+          "name": "精锻石",
+          "category": "精锻石",
+          "count": 23,
+          "sourceCount": 23,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=21&hide=gem,rare,epic,legendary&show=refined",
+          "priorityHint": "5、6、7、8 等区并列",
+          "priorityZones": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "points": [
+            { "zone": 1, "x": 298, "y": 140 },
+            { "zone": 3, "x": 306, "y": 108 },
+            { "zone": 4, "x": 305, "y": 77 },
+            { "zone": 5, "x": 261, "y": 56 },
+            { "zone": 5, "x": 264, "y": 46 },
+            { "zone": 6, "x": 240, "y": 52 },
+            { "zone": 6, "x": 254, "y": 71 },
+            { "zone": 7, "x": 251, "y": 112 },
+            { "zone": 7, "x": 252, "y": 134 },
+            { "zone": 8, "x": 225, "y": 113 },
+            { "zone": 8, "x": 226, "y": 137 },
+            { "zone": 9, "x": 213, "y": 61 },
+            { "zone": 9, "x": 232, "y": 76 },
+            { "zone": 11, "x": 150, "y": 124 },
+            { "zone": 11, "x": 177, "y": 97 },
+            { "zone": 12, "x": 177, "y": 134 },
+            { "zone": 14, "x": 79, "y": 31 },
+            { "zone": 14, "x": 111, "y": 36 },
+            { "zone": 15, "x": 54, "y": 34 },
+            { "zone": 15, "x": 75, "y": 38 },
+            { "zone": 17, "x": 61, "y": 94 },
+            { "zone": 17, "x": 64, "y": 116 },
+            { "zone": 18, "x": 103, "y": 123 }
+          ]
+        },
+        {
+          "name": "宝石",
+          "category": "宝石",
+          "count": 5,
+          "sourceCount": 52,
+          "layerUrl": "https://www.purrwikimania.com/zh/gathering-map#map=21&hide=rare,epic,legendary",
+          "priorityHint": "10、9、18",
+          "priorityZones": [
+            10,
+            9,
+            18
+          ],
+          "points": [
+            { "zone": 2, "x": 255, "y": 160 },
+            { "zone": 5, "x": 275, "y": 26 },
+            { "zone": 7, "x": 257, "y": 134 },
+            { "zone": 9, "x": 207, "y": 83 },
+            { "zone": 10, "x": 164, "y": 55 }
+          ]
+        }
+      ]
+    }
+  ],
+  "landmarkSourceUrl": "https://www.taptap.cn/moment/702592615505201982",
+  "landmarks": [
+    {
+      "map": "森之国",
+      "material": "蓝鸟蛋",
+      "landmark": "密林营地女神像",
+      "player": {
+        "x": 144,
+        "y": 85
+      },
+      "reference": { "zone": 3, "x": 144, "y": 85 }
+    },
+    {
+      "map": "森之国",
+      "material": "蓝鸟蛋",
+      "landmark": "海角巢穴",
+      "player": {
+        "x": 19,
+        "y": 138
+      },
+      "reference": { "zone": 16, "x": 19, "y": 138 }
+    },
+    {
+      "map": "森之国",
+      "material": "蓝鸟蛋",
+      "landmark": "海边森林",
+      "player": {
+        "x": 67,
+        "y": 146
+      },
+      "reference": { "zone": 17, "x": 66, "y": 147 }
+    },
+    {
+      "map": "山之国",
+      "material": "绿洲之星",
+      "landmark": "通海门",
+      "player": {
+        "x": 243,
+        "y": 47
+      },
+      "reference": { "zone": 1, "x": 243, "y": 49 }
+    },
+    {
+      "map": "山之国",
+      "material": "绿洲之星",
+      "landmark": "日照旷野",
+      "player": {
+        "x": 249,
+        "y": 72
+      },
+      "reference": { "zone": 3, "x": 250, "y": 72 }
+    },
+    {
+      "map": "山之国",
+      "material": "绿洲之星",
+      "landmark": "方箱高地",
+      "player": {
+        "x": 149,
+        "y": 158
+      },
+      "reference": { "zone": 18, "x": 150, "y": 157 }
+    },
+    {
+      "map": "泽之国",
+      "material": "八爪鱼",
+      "landmark": "海之宫",
+      "player": {
+        "x": 142,
+        "y": 200
+      },
+      "reference": { "zone": 2, "x": 142, "y": 199 }
+    },
+    {
+      "map": "泽之国",
+      "material": "八爪鱼",
+      "landmark": "水妖岛",
+      "player": {
+        "x": 92,
+        "y": 185
+      },
+      "reference": { "zone": 3, "x": 90, "y": 185 }
+    },
+    {
+      "map": "泽之国",
+      "material": "八爪鱼",
+      "landmark": "珊瑚迷宫",
+      "player": {
+        "x": 175,
+        "y": 143
+      },
+      "reference": { "zone": 6, "x": 175, "y": 145 }
+    },
+    {
+      "map": "龙之国",
+      "material": "大螯蟹",
+      "landmark": "青萍岛",
+      "player": {
+        "x": 243,
+        "y": 92
+      },
+      "reference": { "zone": 1, "x": 243, "y": 91 }
+    },
+    {
+      "map": "龙之国",
+      "material": "大螯蟹",
+      "landmark": "铁门闩",
+      "player": {
+        "x": 154,
+        "y": 121
+      },
+      "reference": { "zone": 5, "x": 155, "y": 121 }
+    },
+    {
+      "map": "龙之国",
+      "material": "大螯蟹",
+      "landmark": "破军山",
+      "player": {
+        "x": 75,
+        "y": 100
+      },
+      "reference": { "zone": 18, "x": 73, "y": 100 }
+    },
+    {
+      "map": "龙之国",
+      "material": "大螯蟹",
+      "landmark": "通天塔",
+      "player": {
+        "x": 82,
+        "y": 259
+      },
+      "reference": { "zone": 18, "x": 83, "y": 259 }
+    },
+    {
+      "map": "龙之国",
+      "material": "大螯蟹",
+      "landmark": "碎玉庭",
+      "player": {
+        "x": 117,
+        "y": 257
+      },
+      "reference": { "zone": 18, "x": 117, "y": 256 }
+    },
+    {
+      "map": "羽之国",
+      "material": "阳光果",
+      "landmark": "结晶螺旋树",
+      "player": {
+        "x": 28,
+        "y": 205
+      },
+      "reference": { "zone": 1, "x": 28, "y": 205 }
+    },
+    {
+      "map": "羽之国",
+      "material": "阳光果",
+      "landmark": "圣堂遗迹",
+      "player": {
+        "x": 224,
+        "y": 242
+      },
+      "reference": { "zone": 2, "x": 223, "y": 242 }
+    },
+    {
+      "map": "羽之国",
+      "material": "阳光果",
+      "landmark": "谐乐水晶二",
+      "player": {
+        "x": 30,
+        "y": 59
+      },
+      "reference": { "zone": 6, "x": 29, "y": 62 }
+    }
+  ]
+}
